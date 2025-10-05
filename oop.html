@@ -1,0 +1,63 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="oop.css"> 
+    <link rel="icon" href="http://clipart-library.com/images_k/money-icon-transparent-background/money-icon-transparent-background-25.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+    
+    <header>
+        <h1>
+            <img src="https://img.icons8.com/?size=100&id=JI2bnOlUlrmw&format=png&color=000000" 
+                 alt="Money Icon" style="width:30px; vertical-align: middle;">
+            Expense Tracker
+        </h1>
+    </header>
+
+   
+    <div class="container">
+        <h2><i class="fa-solid fa-plus-circle"></i> Add Expense</h2>
+
+        <label>Title:</label>
+        <input type="text" placeholder="Enter Expense title" id="title">
+
+        <label>Amount:</label>
+        <input type="number" placeholder="Enter Amount" id="amount">
+
+        <label>Category:</label>
+        <select name="category" id="category">
+            <option value="food">Food</option>
+            <option value="movie">Movie</option>
+            <option value="cloths">Cloths</option>
+            <option value="other">Other</option>
+        </select>
+
+        <button id="addExpenseBtn" type="button"><i class="fa-solid fa-plus"></i> Add Expense</button>
+    </div>
+
+    
+    <div class="container">
+        <h2><i class="fa-solid fa-clipboard-list"></i> Expenses List</h2>
+        <ul id="expenseList"></ul>
+    </div>
+
+    
+    <div class="container">
+        <h2><i class="fa-solid fa-chart-pie"></i> Summary</h2>
+        <p>Total Expenses: <i class="fa-solid fa-indian-rupee-sign"></i> <span id="totalAmount">0</span></p>
+    </div>
+
+    <footer>
+    <p>&copy; 2025 Expense Tracker. All rights reserved. ❤️</p>
+</footer>
+
+    <script src="oop.js"></script>
+</body>
+</html> 
+
